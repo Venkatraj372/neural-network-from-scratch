@@ -1,0 +1,133 @@
+{
+  "gradient_check_max_rel_error": 2.2319095213290266e-07,
+  "architectures": [
+    {
+      "model": "Softmax regression (no hidden layer)",
+      "params": 7850,
+      "val_acc": 0.9442,
+      "train_acc": 0.9334,
+      "test_acc": 0.9273
+    },
+    {
+      "model": "1 hidden layer (128)",
+      "params": 101770,
+      "val_acc": 0.9816,
+      "train_acc": 0.9982,
+      "test_acc": 0.9784
+    },
+    {
+      "model": "2 hidden layers (256-128) + dropout 0.2",
+      "params": 235146,
+      "val_acc": 0.9844,
+      "train_acc": 0.9975,
+      "test_acc": 0.9832
+    }
+  ],
+  "initialisation": [
+    {
+      "init": "zeros",
+      "val_acc_by_epoch": [
+        0.106,
+        0.106,
+        0.106,
+        0.106,
+        0.106
+      ]
+    },
+    {
+      "init": "small",
+      "val_acc_by_epoch": [
+        0.1708,
+        0.9484,
+        0.9664,
+        0.9714,
+        0.9732
+      ]
+    },
+    {
+      "init": "he",
+      "val_acc_by_epoch": [
+        0.9704,
+        0.9768,
+        0.9774,
+        0.9694,
+        0.9802
+      ]
+    }
+  ],
+  "learning_rate": [
+    {
+      "lr": 0.001,
+      "train_loss_by_epoch": [
+        2.1885,
+        1.8565,
+        1.5803,
+        1.35,
+        1.1685
+      ],
+      "final_val_acc": 0.8132
+    },
+    {
+      "lr": 0.1,
+      "train_loss_by_epoch": [
+        0.4779,
+        0.2602,
+        0.2103,
+        0.1783,
+        0.1556
+      ],
+      "final_val_acc": 0.9658
+    },
+    {
+      "lr": 5.0,
+      "train_loss_by_epoch": [
+        2.7276,
+        2.3147,
+        2.313,
+        2.3129,
+        2.3215
+      ],
+      "final_val_acc": 0.0988
+    }
+  ],
+  "test_errors": 168,
+  "top_confusions": [
+    [
+      9,
+      4,
+      8
+    ],
+    [
+      7,
+      2,
+      8
+    ],
+    [
+      5,
+      3,
+      7
+    ],
+    [
+      4,
+      9,
+      7
+    ],
+    [
+      8,
+      9,
+      6
+    ]
+  ],
+  "per_digit_accuracy": [
+    0.9918,
+    0.9956,
+    0.9787,
+    0.9832,
+    0.9817,
+    0.9787,
+    0.9843,
+    0.9767,
+    0.9795,
+    0.9802
+  ]
+}
